@@ -6,7 +6,7 @@
     font-style: normal;
     font-display: swap;
 }
-
+ 
 /* ---------- Variáveis ---------- */
 :root {
     --bg: #080b21;
@@ -19,12 +19,12 @@
     --radius: 12px;
     --pixel: 'Minecraftia', 'Courier New', monospace;
 }
-
+ 
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }
-
+ 
 html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-
+ 
 body {
     margin: 0;
     background: var(--bg);
@@ -33,18 +33,18 @@ body {
     font-size: 1.05rem;
     line-height: 1.7;
 }
-
+ 
 img { max-width: 100%; display: block; }
-
+ 
 a {
     color: var(--blue);
     text-decoration: none;
     transition: color 0.2s;
 }
 a:hover { color: var(--accent); text-decoration: underline; }
-
+ 
 h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
-
+ 
 /* ---------- Navbar ---------- */
 .navbar {
     position: fixed;
@@ -58,19 +58,19 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     backdrop-filter: blur(8px);
     border-bottom: 1px solid var(--border);
 }
-
+ 
 .logo img {
     width: 40px; height: 40px;
     image-rendering: pixelated;
 }
-
+ 
 .nav-links {
     list-style: none;
     display: flex;
     gap: 28px;
     margin: 0; padding: 0;
 }
-
+ 
 .nav-links a {
     color: var(--text);
     font-size: 0.95rem;
@@ -83,7 +83,7 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     border-color: var(--accent);
     text-decoration: none;
 }
-
+ 
 /* ---------- Hero ---------- */
 .hero {
     min-height: 88vh;
@@ -96,7 +96,7 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
         linear-gradient(to bottom, rgba(8, 11, 33, 0.55), var(--bg)),
         url("Imagnes/banner.png") center / cover no-repeat;
 }
-
+ 
 .foto {
     width: 180px; height: 180px;
     margin: 0 auto 20px;
@@ -106,11 +106,11 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     border: 3px solid var(--accent);
     box-shadow: 0 0 0 6px rgba(224, 248, 208, 0.12);
 }
-
+ 
 .hero h1 { margin: 0; font-size: clamp(1.8rem, 5vw, 2.8rem); }
 .nick { margin: 6px 0 0; color: var(--accent); font-size: 1.1rem; }
 .tagline { margin: 14px 0 28px; color: var(--muted); }
-
+ 
 /* ---------- Botões ---------- */
 .botoes {
     display: flex;
@@ -118,7 +118,7 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     justify-content: center;
     gap: 14px;
 }
-
+ 
 .btn {
     display: inline-flex;
     align-items: center;
@@ -137,7 +137,7 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     border-color: var(--accent);
     transform: translateY(-2px);
 }
-
+ 
 .btn-primario {
     background: var(--accent);
     border-color: var(--accent);
@@ -145,16 +145,16 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     font-weight: 600;
 }
 .btn-primario:hover { color: #0b1020; background: #f0ffe6; }
-
+ 
 .pixel-icon { width: 22px; height: 22px; image-rendering: pixelated; }
-
+ 
 /* ---------- Seções ---------- */
 .secao {
     max-width: 1100px;
     margin: 0 auto;
     padding: 80px 5%;
 }
-
+ 
 .secao h2 {
     margin: 0 0 24px;
     font-size: 1.5rem;
@@ -167,10 +167,10 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     margin-top: 12px;
     background: var(--blue);
 }
-
+ 
 .lead { color: var(--muted); max-width: 760px; margin: 0 0 8px; }
 .nota { color: var(--muted); margin-top: 28px; }
-
+ 
 /* ---------- Pixel Art ---------- */
 .intro-pixelart {
     display: flex;
@@ -179,7 +179,7 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     margin-bottom: 36px;
 }
 .intro-pixelart p { margin: 0; color: var(--muted); }
-
+ 
 .avatar-pixelart {
     flex-shrink: 0;
     width: 150px; height: 150px;
@@ -187,13 +187,13 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     border: 3px solid var(--accent);
     image-rendering: pixelated;
 }
-
+ 
 .grade-pixelart {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
     gap: 16px;
 }
-
+ 
 .grade-pixelart img,
 .capturas img {
     width: 100%;
@@ -205,14 +205,14 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     cursor: zoom-in;
     transition: transform 0.25s, border-color 0.25s, filter 0.25s;
 }
-
+ 
 .grade-pixelart img:hover,
 .capturas img:hover {
     transform: scale(1.03);
     border-color: var(--accent);
     filter: brightness(1.1);
 }
-
+ 
 /* ---------- Projetos ---------- */
 .projetos {
     display: grid;
@@ -220,7 +220,7 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     gap: 24px;
     margin-top: 32px;
 }
-
+ 
 .card {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -229,11 +229,11 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     transition: border-color 0.25s, transform 0.25s;
 }
 .card:hover { border-color: var(--blue); transform: translateY(-3px); }
-
+ 
 .card h3 { margin: 0 0 10px; font-size: 1.15rem; }
 .card p { color: var(--muted); margin: 0 0 16px; }
 .card .tags { margin-bottom: 14px; }
-
+ 
 .tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .tags span {
     padding: 2px 10px;
@@ -242,19 +242,19 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     border: 1px solid rgba(224, 248, 208, 0.35);
     border-radius: 999px;
 }
-
+ 
 .capturas {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
     gap: 10px;
 }
 .capturas img { aspect-ratio: 16 / 10; }
-
+ 
 /* ---------- Contato ---------- */
 .contato { text-align: center; }
 .contato .lead { margin: 0 auto 28px; }
 .contato h2::after { margin-left: auto; margin-right: auto; }
-
+ 
 /* ---------- Rodapé ---------- */
 .rodape {
     padding: 28px 5%;
@@ -265,7 +265,7 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     background: #0d1117;
 }
 .rodape p { margin: 0; }
-
+ 
 /* ---------- Modal ---------- */
 .modal {
     display: none;
@@ -277,28 +277,28 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     background: rgba(0, 0, 0, 0.92);
     cursor: zoom-out;
 }
-
+ 
 .modal-conteudo {
     margin: 0;
     max-width: 90%;
     max-height: 90%;
     text-align: center;
 }
-
+ 
 #imgModal {
     max-height: 70vh;
     margin: 0 auto;
     border: 3px solid var(--blue);
     image-rendering: pixelated;
 }
-
+ 
 #legendaModal {
     max-width: 640px;
     margin: 16px auto 0;
     color: var(--muted);
     font-size: 0.95rem;
 }
-
+ 
 .fechar {
     position: absolute;
     top: 16px; right: 32px;
@@ -306,7 +306,7 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     color: var(--text);
     cursor: pointer;
 }
-
+ 
 /* ---------- Responsivo ---------- */
 @media (max-width: 720px) {
     .nav-links { gap: 16px; }
@@ -314,5 +314,7 @@ h1, h2, h3 { font-family: var(--pixel); font-weight: normal; line-height: 1.3; }
     .secao { padding: 60px 6%; }
     .intro-pixelart { flex-direction: column; text-align: center; }
     .projetos { grid-template-columns: 1fr; }
+    .grade-pixelart { grid-template-columns: repeat(2, 1fr); gap: 10px; }
     .card { padding: 20px; }
 }
+ 
